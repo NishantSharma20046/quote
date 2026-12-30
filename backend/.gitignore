@@ -7,3 +7,7 @@ src/generated/
 !.env.example
 *.log
 *.tsbuildinfo
+.vercel
+
+.vercel
+.env*

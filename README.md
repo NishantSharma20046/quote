@@ -2,6 +2,11 @@
 
 A single-page app where a visitor submits a service request (title, category, budget in AED, city) and browses all requests with their vendor quote counts, filtered by category. It has no authentication or user accounts.
 
+## Live demo
+
+- App: https://request-a-quote-web.vercel.app
+- API: https://request-a-quote-api-steel.vercel.app/api/requests
+
 ## Tech stack
 
 | Part | Technologies |
