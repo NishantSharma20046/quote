@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --ui-scale: 1;
+}
+
+@media (min-width: 1500px) and (min-height: 700px) {
+  :root {
+    --ui-scale: 1.12;
+  }
+}
+@media (min-width: 1660px) and (min-height: 800px) {
+  :root {
+    --ui-scale: 1.22;
+  }
+}
+@media (min-width: 1850px) and (min-height: 900px) {
+  :root {
+    --ui-scale: 1.4;
+  }
+}
+@media (min-width: 2400px) and (min-height: 1200px) {
+  :root {
+    --ui-scale: 1.8;
+  }
+}
+
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(55% 75% at 100% 50%, rgb(252 212 206 / 0.45), transparent),
+    linear-gradient(135deg, #fff7ee 0%, #fdece0 100%);
+  color: #1e293b;
+}
